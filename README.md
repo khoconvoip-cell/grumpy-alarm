@@ -13,6 +13,12 @@ An alarm clock that roasts you. Built for Android 8.0+ (API 26).
 | **Back button immunity** | Pressing back does not escape. It just insults you. |
 | **Procedural audio** | No audio files. Each personality synthesises its own tone live (chime / digital bee-bee-beep / siren). |
 
+## Install (no build needed)
+
+Grab the APK from [Releases](https://github.com/khoconvoip-cell/grumpy-alarm/releases/latest), open it on your phone, allow "install from unknown sources", done.
+
+It's debug-signed — fine for sideloading, **not** for Play Store upload. Android 8.0+ (API 26).
+
 ## Build
 
 ```bash
